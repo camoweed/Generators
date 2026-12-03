@@ -56,6 +56,9 @@ dependencies {
 	localRuntime("org.lwjgl:lwjgl-openal::$lwjglNatives")
 	localRuntime("org.lwjgl:lwjgl-opengl::$lwjglNatives")
 	localRuntime("org.lwjgl:lwjgl-stb::$lwjglNatives")
+
+	compileOnly (files("libs/catalyst-core-3.1.1.jar"))
+	compileOnly (files("libs/catalyst-energy-3.0.2.jar"))
 }
 java {
 	toolchain {

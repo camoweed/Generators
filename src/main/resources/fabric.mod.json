@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "examplemod",
+	"id": "generators",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This mod aims to help new BTA modders.",
+	"name": "Generators",
+	"description": "This mod aims to generate.",
 	"authors": [
-		"Turnip Labs"
+		"camoweed_"
 	],
 	"contact": {
 		"homepage": "",
@@ -15,12 +15,11 @@
 	"license": "CC0-1.0",
 	"environment": "*",
 	"entrypoints": {
-		"main": [
-			"turniplabs.examplemod.ExampleMod"
-		]
+		"main": ["camoweed.generators.GeneratorsMod"],
+		"client": ["camoweed.generators.GeneratorsClient"]
 	},
 	"mixins": [
-		"examplemod.mixins.json"
+		"generators.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=${fabricloader}",

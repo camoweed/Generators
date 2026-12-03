@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "north": "generators:block/solar",
+    "west": "generators:block/solar",
+    "east": "generators:block/solar",
+    "south": "generators:block/solar",
+    "up": "generators:block/solar_top",
+    "down": "generators:block/solar"
+  }
+}
