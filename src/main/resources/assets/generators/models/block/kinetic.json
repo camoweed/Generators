@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "north": "generators:block/crank_side",
+    "west": "generators:block/crank_side",
+    "east": "generators:block/crank_side",
+    "south": "generators:block/crank_side",
+    "up": "generators:block/crank_top",
+    "down": "generators:block/crank_side"
+  }
+}

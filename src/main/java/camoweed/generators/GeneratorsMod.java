@@ -20,6 +20,7 @@ public class GeneratorsMod implements ModInitializer {
 		CommonEvents.AFTER_BLOCK_INIT.listen(Key.of(MOD_ID), GeneratorsBlocks::afterBlockInit);
 		//CommonEvents.RECIPES_READY.listen(Key.of(MOD_ID), ExampleRecipes::initializeRecipes);
 		TileEntityDispatcher.addMapping(TileEntitySolarGenerator.class, id("solar"));
+		TileEntityDispatcher.addMapping(TileEntityKineticGenerator.class, id("kinetic"));
 		LOGGER.info("Generators initialized.");
 	}
 

@@ -30,6 +30,7 @@ public class GeneratorsClient implements ClientModInitializer {
 	public static void initBlockModels(BlockModelDispatcher dispatcher) {
 		dispatcher.addDispatch(new BlockModelGeneric<>(GeneratorsBlocks.CUSTOM_BLOCK,loadDataModel("generators:block/custom_block")));
 		dispatcher.addDispatch(new BlockModelGeneric<>(GeneratorsBlocks.SOLAR,loadDataModel("generators:block/solar")));
+		dispatcher.addDispatch(new BlockModelGeneric<>(GeneratorsBlocks.KINETIC,loadDataModel("generators:block/kinetic")));
 	}
 
 }

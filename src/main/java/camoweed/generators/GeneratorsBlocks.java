@@ -14,6 +14,7 @@ import static camoweed.generators.GeneratorsMod.MOD_ID;
 public class GeneratorsBlocks {
 	public static Block<?> CUSTOM_BLOCK;
 	public static Block<?> SOLAR;
+	public static Block<?> KINETIC;
 
 	public static void afterBlockInit() {
 		CUSTOM_BLOCK = new BlockBuilder(MOD_ID)
@@ -30,5 +31,11 @@ public class GeneratorsBlocks {
 			.setBlockSound(BlockSounds.CRYSTAL)
 			.setHardness(1.0F)
 			.build("solar",15679, block -> new BlockLogicEnergyGenerator(block, Materials.BASALT));
+		KINETIC = new BlockBuilder(MOD_ID)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.After(() -> Blocks.DIRT))
+			.setTags(BlockTags.INFINITE_BURN)
+			.setBlockSound(BlockSounds.CRYSTAL)
+			.setHardness(1.0F)
+			.build("kinetic",15680, block -> new BlockLogicKineticGenerator(block, Materials.BASALT));
 	}
 }

@@ -1,2 +1,4 @@
 tile.generators.solar.name=Solar Generator
 tile.generators.solar.desc=Converts sunlight into universal energy. Requires direct sky access.
+tile.generators.kinetic.name=Hand Crank
+tile.generators.kinetic.desc=Converts kinetic force into universal energy.
