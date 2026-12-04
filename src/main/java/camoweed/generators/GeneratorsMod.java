@@ -1,6 +1,8 @@
 package camoweed.generators;
 
 import net.fabricmc.api.ModInitializer;
+import net.minecraft.core.block.entity.TileEntityDispatcher;
+import net.minecraft.core.util.collection.NamespaceID;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import turniplabs.halplibe.HalpLibe;
@@ -17,6 +19,7 @@ public class GeneratorsMod implements ModInitializer {
 		CommonEvents.AFTER_GAME_START.listen(Key.of(MOD_ID), this::afterGameStart);
 		CommonEvents.AFTER_BLOCK_INIT.listen(Key.of(MOD_ID), GeneratorsBlocks::afterBlockInit);
 		//CommonEvents.RECIPES_READY.listen(Key.of(MOD_ID), ExampleRecipes::initializeRecipes);
+		TileEntityDispatcher.addMapping(TileEntitySolarGenerator.class, id("solar"));
 		LOGGER.info("Generators initialized.");
 	}
 
@@ -25,5 +28,8 @@ public class GeneratorsMod implements ModInitializer {
 
 	public void afterGameStart() {
 
+	}
+	public static NamespaceID id(String id) {
+		return NamespaceID.fromPool(MOD_ID, id);
 	}
 }

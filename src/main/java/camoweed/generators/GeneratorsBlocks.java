@@ -29,6 +29,6 @@ public class GeneratorsBlocks {
 			.setTags(BlockTags.INFINITE_BURN)
 			.setBlockSound(BlockSounds.CRYSTAL)
 			.setHardness(1.0F)
-			.build("solar",15679, block -> new BlockLogic(block, Materials.BASALT));
+			.build("solar",15679, block -> new BlockLogicEnergyGenerator(block, Materials.BASALT));
 	}
 }
