@@ -5,6 +5,7 @@ import net.minecraft.client.render.block.model.BlockModelDispatcher;
 import net.minecraft.client.render.block.model.generic.BlockModelGeneric;
 import net.minecraft.client.render.texture.stitcher.AtlasStitcher;
 import net.minecraft.client.render.texture.stitcher.TextureRegistry;
+import net.minecraft.core.util.helper.Side;
 import turniplabs.halplibe.event.defs.ClientEvents;
 import turniplabs.halplibe.helper.TextureHelper;
 import turniplabs.halplibe.util.dependency.Key;
@@ -28,9 +29,16 @@ public class GeneratorsClient implements ClientModInitializer {
 	}
 
 	public static void initBlockModels(BlockModelDispatcher dispatcher) {
-		dispatcher.addDispatch(new BlockModelGeneric<>(GeneratorsBlocks.CUSTOM_BLOCK,loadDataModel("generators:block/custom_block")));
+		final Side[] S_TB = {Side.TOP, Side.BOTTOM};
+		dispatcher.addDispatch(new BlockModelGeneric<>(GeneratorsBlocks.CONDUCTIVE,loadDataModel("generators:block/custom_block")));
 		dispatcher.addDispatch(new BlockModelGeneric<>(GeneratorsBlocks.SOLAR,loadDataModel("generators:block/solar")));
 		dispatcher.addDispatch(new BlockModelGeneric<>(GeneratorsBlocks.KINETIC,loadDataModel("generators:block/kinetic")));
+		dispatcher.addDispatch(new BlockModelBattery<>(GeneratorsBlocks.BATTERY)
+			.setTex(MOD_ID + ":block/battery_top", Side.SOUTH, Side.WEST, Side.EAST)
+			.setTex(MOD_ID + ":block/battery_top", Side.NORTH)
+			.setTex(MOD_ID + ":block/battery_top", S_TB)
+		);
+		//dispatcher.addDispatch(new BlockModelBattery<>(GeneratorsBlocks.BATTERY,loadDataModel("generators:block/battery")));
 	}
 
 }

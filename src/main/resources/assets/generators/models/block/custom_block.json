@@ -1,6 +1,11 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "generators:block/custom_block"
+    "up": "generators:block/conduit_top",
+    "down": "generators:block/conduit",
+    "north": "generators:block/conduit",
+    "west": "generators:block/conduit",
+    "east": "generators:block/conduit",
+    "south": "generators:block/conduit"
   }
 }
