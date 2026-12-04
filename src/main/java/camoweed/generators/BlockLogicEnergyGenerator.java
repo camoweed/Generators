@@ -24,7 +24,11 @@ public class BlockLogicEnergyGenerator extends BlockLogicGeneratorBase implement
 			TileEntity var10 = world.getTileEntity(tilePos);
 			if (var10 instanceof TileEntitySolarGenerator solar) {
 				String energy = String.valueOf(solar.getEnergy());
-				player.sendMessage(energy);
+				String cap = String.valueOf(solar.getCapacity());
+				String maxR = String.valueOf(solar.getMaxReceive());
+				String maxP = String.valueOf(solar.getMaxProvide());
+				player.sendMessage(energy + " " + cap + " " + maxP + " " + maxR);
+				//solar.generateEnergy(2);
 			}
 		}
 		return true;

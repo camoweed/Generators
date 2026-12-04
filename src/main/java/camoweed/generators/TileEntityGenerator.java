@@ -3,11 +3,12 @@ package camoweed.generators;
 import org.jetbrains.annotations.NotNull;
 import sunsetsatellite.catalyst.Catalyst;
 import sunsetsatellite.catalyst.core.util.Direction;
+import sunsetsatellite.catalyst.energy.simple.impl.TileEntityEnergyGenerator;
 
-public abstract class TileEntityGenerator extends  TileEntityGeneratorBase {
+public abstract class TileEntityGenerator extends TileEntityEnergyGenerator {
 	@Override
 	public boolean canReceive(@NotNull Direction dir) {
-		return false;
+		return true;
 	}
 
 	@Override

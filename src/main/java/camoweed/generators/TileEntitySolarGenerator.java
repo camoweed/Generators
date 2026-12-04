@@ -3,12 +3,12 @@ package camoweed.generators;
 public class TileEntitySolarGenerator extends TileEntityGenerator {
 	public TileEntitySolarGenerator() {
 		capacity = 10;
+		maxProvide = 2;
+		maxReceive = 2;
 }
 	@Override
 	public void tick() {
 		super.tick();
-		generateEnergy(2);
-		//energy = this.getEnergy();
-		//LOGGER.info(String.valueOf(energy));
+		if(!worldObj.canLoadedBlockSeeSky(tilePos)) generateEnergy(1);
 	}
 }
