@@ -27,7 +27,7 @@ public class BlockLogicEnergyGenerator extends BlockLogicGeneratorBase implement
 				String cap = String.valueOf(solar.getCapacity());
 				String maxR = String.valueOf(solar.getMaxReceive());
 				String maxP = String.valueOf(solar.getMaxProvide());
-				player.sendMessage(energy + " " + cap + " " + maxP + " " + maxR);
+				player.sendMessage("§0§3§p⚡§r" + energy + " §0§8§p⏻§r" + cap + " §0§b§p↓§r" + maxR + " §0§1§p↑§r" + maxP );
 				//solar.generateEnergy(2);
 			}
 		}

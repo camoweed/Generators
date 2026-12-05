@@ -23,11 +23,11 @@ public class BlockLogicKineticGenerator extends BlockLogicGeneratorBase implemen
 		if (!world.isClientSide) {
 			TileEntity var10 = world.getTileEntity(tilePos);
 			if (var10 instanceof TileEntityKineticGenerator crank) {
-				String energy = String.valueOf(crank.getEnergy());
-				String cap = String.valueOf(crank.getCapacity());
-				String maxR = String.valueOf(crank.getMaxReceive());
-				String maxP = String.valueOf(crank.getMaxProvide());
-				player.sendMessage(energy + " " + cap + " " + maxP + " " + maxR);
+//				String energy = String.valueOf(crank.getEnergy());
+//				String cap = String.valueOf(crank.getCapacity());
+//				String maxR = String.valueOf(crank.getMaxReceive());
+//				String maxP = String.valueOf(crank.getMaxProvide());
+				//player.sendMessage(energy + " " + cap + " " + maxP + " " + maxR);
 				crank.generateEnergy(1);
 			}
 		}
