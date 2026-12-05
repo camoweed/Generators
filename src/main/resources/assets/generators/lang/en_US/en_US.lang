@@ -4,3 +4,5 @@ tile.generators.kinetic.name=Hand Crank
 tile.generators.kinetic.desc=Converts kinetic force into universal energy.
 tile.generators.battery.name=Universal Energy Battery
 tile.generators.battery.desc=Stores universal energy.
+tile.generators.conductive.name=Conductive Block
+tile.generators.conductive.desc=Transfers universal energy.
